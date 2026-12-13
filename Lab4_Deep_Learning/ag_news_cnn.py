@@ -125,7 +125,7 @@ def main():
 
     torch.manual_seed(42)
     print("Loading AG News dataset...")
-    dataset = load_dataset("ag_news")
+    dataset = load_dataset("fancyzhx/ag_news")
     train_rows = list(dataset["train"])
     test_rows = list(dataset["test"])
     if args.max_train:
